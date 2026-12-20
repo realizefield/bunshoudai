@@ -261,10 +261,10 @@ circle{fill:none;stroke-width:3;stroke-linecap:round;}
     <div class="hint-box" id="h1">子どもが出発してから x 分後に追いつくとする。<br>母の時間 = x+10 分。60(x+10) = 100x。</div>
     <div id="t1" class="timer-wrap"><div class="timer-ring" id="ring-q1"><svg viewBox="0 0 44 44"><circle class="tbg" cx="22" cy="22" r="20"/><circle class="tfg" cx="22" cy="22" r="20"/></svg><div class="tcenter">0:00</div></div><div class="timer-msg">自力で考えましょう。<span class="goal">目標 4分以内</span></div></div>
     <div class="choices" id="ch-q1">
-      <button class="ch" onclick="ans('q1',0,0)"><span class="cnum">1</span>12分後</button>
-      <button class="ch" onclick="ans('q1',1,0)"><span class="cnum">2</span>15分後</button>
-      <button class="ch" onclick="ans('q1',2,0)"><span class="cnum">3</span>18分後</button>
-      <button class="ch" onclick="ans('q1',3,0)"><span class="cnum">4</span>20分後</button>
+      <button class="ch" onclick="ans('q1',0,1)"><span class="cnum">1</span>12分後</button>
+      <button class="ch" onclick="ans('q1',1,1)"><span class="cnum">2</span>15分後</button>
+      <button class="ch" onclick="ans('q1',2,1)"><span class="cnum">3</span>18分後</button>
+      <button class="ch" onclick="ans('q1',3,1)"><span class="cnum">4</span>20分後</button>
     </div>
     <div class="fb-ok" id="fb-ok-q1"><span class="fb-icon">🎉</span><span class="fb-text">正解！すばらしい！<span class="fb-sub">紙吹雪が舞っています ✨</span></span></div>
     <div class="fb-ng" id="fb-ng-q1"><span class="fb-icon">😢</span><span class="fb-text">おしい！もう少し！<span class="fb-sub">💡 ヒントやステップ解説を見てみよう</span></span><button class="reset-btn" onclick="resetQ('q1')">🔄 もう一度</button></div>
@@ -483,5 +483,8 @@ function _launchConfetti(){
 }
 
 </script>
+<!-- vx-pop -->
+<script src="vx_ME2-3.js?v=1"></script>
+<script src="lib/vx-pop.js?v=1"></script>
 </body>
 </html>
