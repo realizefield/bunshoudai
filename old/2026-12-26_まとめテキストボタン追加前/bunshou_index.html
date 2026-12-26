@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文章題　一次方程式・連立方程式・二次方程式 | 江原予備校 GAMBA</title>
+<style>
+:root{
+  --bg:#f6f4ee; --card:#ffffff; --ink:#2b2b2b; --sub:#666; --main:#1f6f5c; --main-d:#14503f;
+  --accent:#e07a1f; --line:#d9d4c5; --soft:#e8f3ef;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Yu Gothic","Meiryo",sans-serif;line-height:1.9;font-size:17px}
+header{background:var(--main);color:#fff;padding:18px 16px}
+header h1{margin:0;font-size:1.35rem}
+header p{margin:4px 0 0;font-size:.9rem;opacity:.9}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 4px;max-width:900px;margin:0 auto}
+nav a{border:1px solid var(--main);background:#fff;color:var(--main);border-radius:20px;padding:6px 12px;font-size:.88rem;text-decoration:none;line-height:1.5}
+nav a.on{background:var(--main);color:#fff}
+main{max-width:900px;margin:0 auto;padding:8px 12px 60px}
+.notice{background:var(--soft);border:1.5px solid var(--main);border-radius:10px;padding:10px 14px;margin:14px 0;font-size:.95rem;line-height:1.8}
+.summary{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:.88rem}
+.summary b{font-size:1rem}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:baseline}
+.dot.a{background:#1f8a4c}.dot.b{background:#e0a01f}.dot.c{background:#c0392b}.dot.n{background:#aaa}
+.g-big{margin:26px 0 4px;padding:8px 14px;background:#14503f;color:#fff;font-size:18px;font-weight:bold;border-radius:8px;letter-spacing:.1em}
+.g-sec{font-size:1.05rem;font-weight:bold;color:var(--main-d);border-left:5px solid var(--main);padding-left:10px;margin:26px 0 10px}
+.u-list{display:flex;flex-direction:column;gap:8px}
+.u-card{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:0 10px 0 0;width:100%}
+.u-card:hover{border-color:var(--main);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.u-link{display:flex;align-items:center;gap:12px;flex:1;min-width:0;padding:12px 4px 12px 14px;color:var(--ink);text-decoration:none}
+.u-no{background:var(--main);color:#fff;font-weight:bold;border-radius:8px;min-width:2.3em;text-align:center;padding:2px 6px;flex-shrink:0}
+.u-name{flex:1;font-weight:bold;line-height:1.45}
+.u-sub{display:block;font-size:.82rem;font-weight:normal;color:var(--sub);margin-top:2px}
+.u-code{display:inline-block;font-size:.75rem;color:var(--main-d);background:var(--soft);border-radius:4px;padding:0 6px;margin-right:6px}
+.u-star{color:#e0a01f;margin-right:6px;letter-spacing:-1px}
+.u-go{color:#b9b5a6;font-size:1.1rem}
+.u-exs{flex-basis:100%;padding:0 12px 10px calc(14px + 2.3em + 24px);margin-top:-8px}
+@media(max-width:560px){.u-exs{padding-left:10px}}
+.u-ex{display:inline-block;font-size:.75rem;font-weight:bold;color:#fff;border-radius:10px;padding:0 9px;margin:3px 4px 0 0;text-decoration:none;line-height:1.7}
+.u-ex.k1{background:#e67e22}.u-ex.k2{background:#7b1fa2}.u-ex.k3{background:#1f6f5c}
+.u-card.soon{opacity:.55}.u-card.soon .u-no{background:#999}.u-card.soon .u-link{cursor:default}
+.u-soon{font-size:.75rem;color:#888;border:1px solid #bbb;border-radius:10px;padding:0 8px;flex-shrink:0}
+.u-abc{display:flex;gap:4px;flex-shrink:0}
+.abc{width:30px;height:30px;border-radius:50%;border:1.5px solid #cfcab9;background:#fff;color:#999;font-weight:bold;font-family:inherit;font-size:.85rem;cursor:pointer;padding:0}
+.abc.a.sel{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.abc.b.sel{background:#e0a01f;border-color:#e0a01f;color:#fff}
+.abc.c.sel{background:#c0392b;border-color:#c0392b;color:#fff}
+.u-card.st-a{background:#f0fdf4;border-color:#86efac}
+.u-card.st-b{background:#fffaf0;border-color:#f3cf86}
+.u-card.st-c{background:#fdf1f0;border-color:#f0a8a0}
+@media(max-width:560px){.u-link{gap:8px;padding-left:10px}.abc{width:26px;height:26px;font-size:.8rem}.u-go{display:none}}
+.confetti-piece{position:fixed;top:-20px;opacity:0;animation:confettiFall linear forwards;pointer-events:none;z-index:9999}
+@keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:1}80%{opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}
+footer{text-align:center;color:var(--sub);font-size:.8rem;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>文章題　一次方程式・連立方程式・二次方程式</h1>
+  <p>江原予備校 GAMBA　／　文章を読み解いて、式を立てましょう。わからないところは、何度でも「例題」を見直してください。</p>
+</header>
+<nav><a href="https://realizefield.github.io/j-math-kansu/kansu_index.html">📊 関数</a><a href="bunshou_index.html" class="on">📝 文章題</a></nav>
+<main>
+<div class="notice">
+見たい単元をえらんで、押してください。はじめての人は、<b>1番から順番に</b>進みましょう。各単元は「例題で考え方を学ぶ → 基本演習 → 応用演習 → 確認問題」の順です。<br>
+終わったら、右の <b>A</b>（わかった）・<b>B</b>（要復習）・<b>C</b>（何度も復習）で自己評価しましょう。もう一度押すと消えます。
+<div class="summary">
+<span><span class="dot a"></span>A わかった <b id="cnt-a">0</b></span>
+<span><span class="dot b"></span>B 要復習 <b id="cnt-b">0</b></span>
+<span><span class="dot c"></span>C 何度も復習 <b id="cnt-c">0</b></span>
+<span><span class="dot n"></span>未実施 <b id="cnt-n">35</b></span>
+</div>
+</div>
+<div class="g-big">【中1　一次方程式の文章題】</div>
+<div class="g-sec">1　個数と代金</div>
+<div class="u-list">
+<div class="u-card" data-id="ME1"><a class="u-link" href="ME1.html"><span class="u-no">1</span><span class="u-name">個数と代金<span class="u-sub"><span class="u-code">ME-1</span><span class="u-star">★☆☆</span>方程式の文章題の基本・式の立て方・表で整理する</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME2"><a class="u-link" href="ME2.html"><span class="u-no">2</span><span class="u-name">個数と代金②<span class="u-sub"><span class="u-code">ME-2</span><span class="u-star">★★☆</span>応用パターン・複数の品物・合計金額の問題</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">2　速さ・時間・距離</div>
+<div class="u-list">
+<div class="u-card" data-id="ME2-0"><a class="u-link" href="ME2-0.html"><span class="u-no">3</span><span class="u-name">速さの基本<span class="u-sub"><span class="u-code">ME-2-0</span><span class="u-star">★☆☆</span>速さ・時間・距離の関係・単位の換算・「はじき」の図</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME2-1"><a class="u-link" href="ME2-1.html"><span class="u-no">4</span><span class="u-name">速さ① 往復の問題<span class="u-sub"><span class="u-code">ME-2-1</span><span class="u-star">★★☆</span>往復の時間と距離・線分図で整理・方程式の立て方</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME2-2"><a class="u-link" href="ME2-2.html"><span class="u-no">5</span><span class="u-name">速さ② 出会いの問題<span class="u-sub"><span class="u-code">ME-2-2</span><span class="u-star">★★★</span>2人が出会う時刻・反対方向に進む・距離の和</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME2-3"><a class="u-link" href="ME2-3.html"><span class="u-no">6</span><span class="u-name">速さ③ 追いつきの問題<span class="u-sub"><span class="u-code">ME-2-3</span><span class="u-star">★★★</span>追いつくまでの時間・同じ方向に進む・距離の差</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">3　過不足・年齢</div>
+<div class="u-list">
+<div class="u-card" data-id="ME3"><a class="u-link" href="ME3.html"><span class="u-no">7</span><span class="u-name">過不足の問題<span class="u-sub"><span class="u-code">ME-3</span><span class="u-star">★★☆</span>あまる・足りない・人数を求める・2通りの配り方</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME4"><a class="u-link" href="ME4.html"><span class="u-no">8</span><span class="u-name">年齢の問題<span class="u-sub"><span class="u-code">ME-4</span><span class="u-star">★★☆</span>何年後・何年前・2人の年齢の関係・方程式で解く</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">4　解と定数・比例式</div>
+<div class="u-list">
+<div class="u-card" data-id="ME5"><a class="u-link" href="ME5.html"><span class="u-no">9</span><span class="u-name">解と定数 a の問題<span class="u-sub"><span class="u-code">ME-5</span><span class="u-star">★★★</span>方程式の解から係数・aの値を求める・逆問題</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME6"><a class="u-link" href="ME6.html"><span class="u-no">10</span><span class="u-name">比例式の利用①<span class="u-sub"><span class="u-code">ME-6</span><span class="u-star">★★☆</span>比例式の基本・a:b = c:d → ad=bc・方程式に直す</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME6-1"><a class="u-link" href="ME6-1.html"><span class="u-no">11</span><span class="u-name">比例式の利用②<span class="u-sub"><span class="u-code">ME-6-1</span><span class="u-star">★★★</span>合計から求める・比に分ける・応用パターン</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME6-2"><a class="u-link" href="ME6-2.html"><span class="u-no">12</span><span class="u-name">比例式の利用③<span class="u-sub"><span class="u-code">ME-6-2</span><span class="u-star">★★★★</span>変化後の比・応用問題・連立的な考え方</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">5　食塩水の濃度</div>
+<div class="u-list">
+<div class="u-card" data-id="ME9-1"><a class="u-link" href="ME9-1.html"><span class="u-no">13</span><span class="u-name">食塩水の基礎<span class="u-sub"><span class="u-code">ME-9-1</span><span class="u-star">★★☆</span>濃度とは何か・食塩の量の求め方・濃度の公式</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME9-2"><a class="u-link" href="ME9-2.html"><span class="u-no">14</span><span class="u-name">食塩水を加える<span class="u-sub"><span class="u-code">ME-9-2</span><span class="u-star">★★★</span>2種類の食塩水を混ぜる・食塩の量に注目・濃度を求める</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME9-3"><a class="u-link" href="ME9-3.html"><span class="u-no">15</span><span class="u-name">食塩を加える<span class="u-sub"><span class="u-code">ME-9-3</span><span class="u-star">★★★</span>食塩のみを追加・濃くする問題・全体の量の変化</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME9-4"><a class="u-link" href="ME9-4.html"><span class="u-no">16</span><span class="u-name">水を加える・蒸発<span class="u-sub"><span class="u-code">ME-9-4</span><span class="u-star">★★★★</span>水でうすめる・蒸発で濃くする・食塩の量は不変</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">6　入試応用</div>
+<div class="u-list">
+<div class="u-card" data-id="ME7"><a class="u-link" href="ME7.html"><span class="u-no">17</span><span class="u-name">桁の問題<span class="u-sub"><span class="u-code">ME-7</span><span class="u-star">★★★★</span>2桁・3桁の入れかえ・10x+y の表し方・入試典型</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME8"><a class="u-link" href="ME8.html"><span class="u-no">18</span><span class="u-name">列車の問題<span class="u-sub"><span class="u-code">ME-8</span><span class="u-star">★★★★</span>鉄橋・トンネル・列車の長さを求める・速さと長さ</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="ME10"><a class="u-link" href="ME10.html"><span class="u-no">19</span><span class="u-name">時計の針の追いつき<span class="u-sub"><span class="u-code">ME-10</span><span class="u-star">★★★★★</span>長針と短針・角度の計算・難関校対策</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-big">【中2　連立方程式の文章題】</div>
+<div class="g-sec">7　個数と代金</div>
+<div class="u-list">
+<div class="u-card" data-id="MR1"><a class="u-link" href="MR1.html"><span class="u-no">20</span><span class="u-name">個数と代金<span class="u-sub"><span class="u-code">MR-1</span><span class="u-star">★☆☆</span>連立方程式の基礎・2つの未知数・加減法・代入法</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">8　速さ・時間・距離</div>
+<div class="u-list">
+<div class="u-card" data-id="MR2"><a class="u-link" href="MR2.html"><span class="u-no">21</span><span class="u-name">時間と距離①<span class="u-sub"><span class="u-code">MR-2</span><span class="u-star">★★☆</span>片道2区間の問題・線分図で整理・分数の方程式</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MR3"><a class="u-link" href="MR3.html"><span class="u-no">22</span><span class="u-name">時間と距離②<span class="u-sub"><span class="u-code">MR-3</span><span class="u-star">★★★</span>往復・峠越え・上りと下りの速さ・富山県・熊本県の入試問題</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MR4"><a class="u-link" href="MR4.html"><span class="u-no">23</span><span class="u-name">出会い・追いつき<span class="u-sub"><span class="u-code">MR-4</span><span class="u-star">★★★</span>池の周りの問題・反対方向と同方向・1周分の差</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MR5"><a class="u-link" href="MR5.html"><span class="u-no">24</span><span class="u-name">鉄橋とトンネル<span class="u-sub"><span class="u-code">MR-5</span><span class="u-star">★★★★</span>列車の長さと速さ・渡る・隠れる・すれちがう・入試典型</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">9　食塩水・割合・整数</div>
+<div class="u-list">
+<div class="u-card" data-id="MR6"><a class="u-link" href="MR6.html"><span class="u-no">25</span><span class="u-name">食塩水の濃度<span class="u-sub"><span class="u-code">MR-6</span><span class="u-star">★★★</span>2種類の食塩水を混ぜる・食塩の量に注目・連立で解く</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MR7"><a class="u-link" href="MR7.html"><span class="u-no">26</span><span class="u-name">生徒数の増減<span class="u-sub"><span class="u-code">MR-7</span><span class="u-star">★★★★</span>増加率・減少率・パーセントの計算・複数年の変化</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MR8"><a class="u-link" href="MR8.html"><span class="u-no">27</span><span class="u-name">整数問題<span class="u-sub"><span class="u-code">MR-8</span><span class="u-star">★★★★</span>2桁・3桁の自然数・位の入れかえ・各位の和の関係</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-big">【中3　二次方程式の文章題】</div>
+<div class="g-sec">10　係数・解を求める</div>
+<div class="u-list">
+<div class="u-card" data-id="MQ1"><a class="u-link" href="MQ-1.html"><span class="u-no">28</span><span class="u-name">1つの解からaの値を求める<span class="u-sub"><span class="u-code">MQ-1</span><span class="u-star">★★☆</span>解を代入してaを求める・もう1つの解を因数分解で求める・係数にaを含む場合（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MQ2"><a class="u-link" href="MQ-2.html"><span class="u-no">29</span><span class="u-name">2つの解からa，bを求める<span class="u-sub"><span class="u-code">MQ-2</span><span class="u-star">★★☆</span>2つの解をそれぞれ代入・連立方程式でa，bを求める・係数が3の場合（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">11　連続する数を求める</div>
+<div class="u-list">
+<div class="u-card" data-id="MQ3"><a class="u-link" href="MQ-3.html"><span class="u-no">30</span><span class="u-name">連続する3つの数を求める<span class="u-sub"><span class="u-code">MQ-3</span><span class="u-star">★★☆</span>χ，χ+1，χ+2 とおく・「は・が」→ ＝ の式を作る・最大の平方と他2数の積（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MQ4"><a class="u-link" href="MQ-4.html"><span class="u-no">31</span><span class="u-name">連続する偶数・奇数を求める<span class="u-sub"><span class="u-code">MQ-4</span><span class="u-star">★★☆</span>χ，χ+2，χ+4 とおく（差が2）・偶数・奇数で同じ置き方・2番目の二乗と残りの和（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">12　図形・面積・体積</div>
+<div class="u-list">
+<div class="u-card" data-id="MQ5"><a class="u-link" href="MQ-5.html"><span class="u-no">32</span><span class="u-name">道幅を求める<span class="u-sub"><span class="u-code">MQ-5</span><span class="u-star">★★★</span>道を端に平行移動する発想・（縦－χ）（横－χ）で式を作る・外側に道がある場合（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MQ6"><a class="u-link" href="MQ-6.html"><span class="u-no">33</span><span class="u-name">体積を求める（4すみを切り取る）<span class="u-sub"><span class="u-code">MQ-6</span><span class="u-star">★★★</span>底面の縦・横・高さを確認・（縦－○）（横－○）×高さ＝体積・横が縦の2倍のタイプ（やや難）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+<div class="g-sec">13　動点・総合</div>
+<div class="u-list">
+<div class="u-card" data-id="MQ7"><a class="u-link" href="MQ-7.html"><span class="u-no">34</span><span class="u-name">動点の問題<span class="u-sub"><span class="u-code">MQ-7</span><span class="u-star">★★★★</span>点の位置をχで表す・全体から引いて面積を求める・変域で場合分け（アニメーション付き）</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+<div class="u-card" data-id="MQ8"><a class="u-link" href="MQ-8.html"><span class="u-no">35</span><span class="u-name">様々な問題（総合）<span class="u-sub"><span class="u-code">MQ-8</span><span class="u-star">★★★★</span>まわりの長さと面積・平行四辺形・正方形・入試頻出の総合問題</span></span><span class="u-go">▶</span></a><span class="u-abc"><button class="abc a" data-g="a" title="A わかった">A</button><button class="abc b" data-g="b" title="B 要復習">B</button><button class="abc c" data-g="c" title="C 何度も復習">C</button></span></div>
+</div>
+</main>
+<footer>© 江原予備校　GAMBAシステム</footer>
+<script>
+var STORAGE_KEY="gamba_bunshou_status_v1";
+var IDS=["ME1", "ME2", "ME2-0", "ME2-1", "ME2-2", "ME2-3", "ME3", "ME4", "ME5", "ME6", "ME6-1", "ME6-2", "ME9-1", "ME9-2", "ME9-3", "ME9-4", "ME7", "ME8", "ME10", "MR1", "MR2", "MR3", "MR4", "MR5", "MR6", "MR7", "MR8", "MQ1", "MQ2", "MQ3", "MQ4", "MQ5", "MQ6", "MQ7", "MQ8"];
+var status={};
+try{ var s=localStorage.getItem(STORAGE_KEY); if(s) status=JSON.parse(s)||{}; }catch(e){}
+function save(){ try{ localStorage.setItem(STORAGE_KEY,JSON.stringify(status)); }catch(e){} }
+function paint(card){
+  var g=status[card.getAttribute('data-id')];
+  card.classList.remove('st-a','st-b','st-c'); if(g) card.classList.add('st-'+g);
+  card.querySelectorAll('.abc').forEach(function(b){ b.classList.toggle('sel', b.getAttribute('data-g')===g); });
+}
+function summary(){
+  var c={a:0,b:0,c:0,n:0};
+  IDS.forEach(function(id){ var g=status[id]; c[(g==='a'||g==='b'||g==='c')?g:'n']++; });
+  ['a','b','c','n'].forEach(function(k){ document.getElementById('cnt-'+k).textContent=c[k]; });
+}
+function confetti(){
+  var cols=['#1f6f5c','#e07a1f','#1f8a4c','#e0a01f','#c0392b','#3b82f6','#ff4081'];
+  for(var i=0;i<90;i++){
+    var p=document.createElement('div'); p.className='confetti-piece';
+    p.style.left=(Math.random()*100)+'vw'; p.style.width=(6+Math.random()*7)+'px'; p.style.height=(4+Math.random()*6)+'px';
+    p.style.background=cols[i%cols.length]; p.style.animationDuration=(2+Math.random()*1.5)+'s'; p.style.animationDelay=(Math.random()*.4)+'s';
+    document.body.appendChild(p); setTimeout(function(x){ return function(){ x.remove(); }; }(p),4200);
+  }
+}
+document.querySelectorAll('.u-card').forEach(function(card){
+  paint(card);
+  card.querySelectorAll('.abc').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=card.getAttribute('data-id'), g=b.getAttribute('data-g');
+      if(status[id]===g) delete status[id]; else { status[id]=g; if(g==='a') confetti(); }
+      save(); paint(card); summary();
+    });
+  });
+});
+summary();
+</script>
+<script src="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bar.js" data-page="bunsho" defer></script>
+</body>
+</html>

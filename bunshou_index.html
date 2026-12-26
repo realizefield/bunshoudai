@@ -52,6 +52,16 @@ main{max-width:900px;margin:0 auto;padding:8px 12px 60px}
 @media(max-width:560px){.u-link{gap:8px;padding-left:10px}.abc{width:26px;height:26px;font-size:.8rem}.u-go{display:none}}
 .confetti-piece{position:fixed;top:-20px;opacity:0;animation:confettiFall linear forwards;pointer-events:none;z-index:9999}
 @keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:1}80%{opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.mt{margin:16px 0 4px}
+.mt-h{font-weight:bold;color:var(--main-d);margin-bottom:6px}
+.mt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mt-c{display:flex;flex-direction:column;gap:6px}
+.mt-b{display:block;background:var(--main);color:#fff;border-radius:12px;padding:12px 10px;text-align:center;text-decoration:none;font-weight:bold;line-height:1.5}
+.mt-b:hover{background:var(--main-d)}
+.mt-b small{display:block;font-weight:normal;font-size:.78rem;opacity:.95}
+.mt-k{display:block;text-align:center;font-size:.85rem;font-weight:bold;color:var(--main);background:#fff;border:1.5px solid var(--main);border-radius:12px;padding:5px;text-decoration:none}
+.mt-k:hover{background:var(--soft)}
+@media(max-width:560px){.mt-row{grid-template-columns:1fr}.mt-c{flex-direction:row}.mt-b{flex:1}.mt-k{display:flex;align-items:center;padding:5px 12px}}
 footer{text-align:center;color:var(--sub);font-size:.8rem;padding:20px}
 </style>
 </head>
@@ -70,6 +80,14 @@ footer{text-align:center;color:var(--sub);font-size:.8rem;padding:20px}
 <span><span class="dot b"></span>B 要復習 <b id="cnt-b">0</b></span>
 <span><span class="dot c"></span>C 何度も復習 <b id="cnt-c">0</b></span>
 <span><span class="dot n"></span>未実施 <b id="cnt-n">35</b></span>
+</div>
+</div>
+<div class="mt">
+<div class="mt-h">📖 まとめテキスト（印刷して書きこめます）</div>
+<div class="mt-row">
+<div class="mt-c"><a class="mt-b" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_ME_text.pdf" target="_blank" rel="noopener">一次方程式の<br>まとめテキスト<small>中1・19単元・38ページ</small></a><a class="mt-k" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_ME_text_kaitou.pdf" target="_blank" rel="noopener">解答</a></div>
+<div class="mt-c"><a class="mt-b" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_MR_text.pdf" target="_blank" rel="noopener">連立方程式の<br>まとめテキスト<small>中2・8単元・16ページ</small></a><a class="mt-k" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_MR_text_kaitou.pdf" target="_blank" rel="noopener">解答</a></div>
+<div class="mt-c"><a class="mt-b" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_MQ_text.pdf" target="_blank" rel="noopener">二次方程式の<br>まとめテキスト<small>中3・8単元・16ページ</small></a><a class="mt-k" href="https://realizefield.github.io/gamba_chugaku_seito/chugaku_tangen/bunsho/set_MQ_text_kaitou.pdf" target="_blank" rel="noopener">解答</a></div>
 </div>
 </div>
 <div class="g-big">【中1　一次方程式の文章題】</div>
